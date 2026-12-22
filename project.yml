@@ -1,0 +1,46 @@
+# The Xcode project is made from this file by XcodeGen (brew install xcodegen; xcodegen generate), so there is
+# no project file to keep in step by hand.
+name: QBSense
+options:
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  QBSense:
+    type: application
+    platform: iOS
+    sources: [QBSense]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.qbsense.app
+        TARGETED_DEVICE_FAMILY: "1" # iPhone only for now; iPads can still run it in iPhone size
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: QBSense/Info.plist
+      properties:
+        CFBundleDisplayName: QB Sense
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        LSRequiresIPhoneOS: true
+        UILaunchScreen:
+          UIColorName: Navy
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+          UISceneConfigurations:
+            UIWindowSceneSessionRoleApplication:
+              - UISceneConfigurationName: Default
+                UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).SceneDelegate
+schemes:
+  QBSense:
+    build:
+      targets:
+        QBSense: all

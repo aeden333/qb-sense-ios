@@ -1,0 +1,52 @@
+# Builds the app on one of GitHub's Macs, starts it in a simulated iPhone and takes pictures of it.
+# Nothing is signed and nothing is sent to Apple. The pictures and the build log go to the branch "build-result".
+name: Build and look
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write # only to save the result branch
+concurrency:
+  group: build
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the Xcode project
+        run: |
+          mkdir -p result
+          brew install xcodegen
+          xcodegen generate 2>&1 | tee result/project.log
+      - name: Build for the simulated iPhone
+        run: |
+          set -o pipefail
+          xcodebuild -version | tee result/build.log
+          xcodebuild -project QBSense.xcodeproj -scheme QBSense -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee -a result/build.log
+      - name: Open it and take pictures
+        run: |
+          ID=$(xcrun simctl list devices available | grep -E '^ +iPhone' | head -1 | grep -oE '[0-9A-F]{8}(-[0-9A-F]{4}){3}-[0-9A-F]{12}')
+          xcrun simctl list devices available | grep "$ID" | tee result/phone.txt
+          xcrun simctl boot "$ID"
+          xcrun simctl bootstatus "$ID" -b
+          xcrun simctl install "$ID" build/Build/Products/Debug-iphonesimulator/QBSense.app
+          xcrun simctl launch "$ID" com.qbsense.app
+          sleep 20
+          xcrun simctl io "$ID" screenshot result/after-20s.png
+          sleep 25
+          xcrun simctl io "$ID" screenshot result/after-45s.png
+          xcrun simctl spawn "$ID" launchctl list | grep com.qbsense.app | tee result/running.txt || echo "not running" | tee result/running.txt
+      - name: Save the result
+        if: always()
+        run: |
+          grep -E 'error:|warning:|BUILD (SUCCEEDED|FAILED)' result/build.log | sort -u | head -60 > result/summary.txt || true
+          cd result
+          git init -q -b build-result
+          git -c user.name=build -c user.email=build@users.noreply.github.com add -A
+          git -c user.name=build -c user.email=build@users.noreply.github.com commit -q -m "Result of build $GITHUB_RUN_NUMBER"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" build-result
