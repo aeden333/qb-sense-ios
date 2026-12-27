@@ -35,12 +35,18 @@ jobs:
           xcrun simctl boot "$ID"
           xcrun simctl bootstatus "$ID" -b
           xcrun simctl install "$ID" build/Build/Products/Debug-iphonesimulator/QBSense.app
-          xcrun simctl launch "$ID" com.qbsense.app
-          sleep 20
-          xcrun simctl io "$ID" screenshot result/after-20s.png
-          sleep 25
-          xcrun simctl io "$ID" screenshot result/after-45s.png
-          xcrun simctl spawn "$ID" launchctl list | grep com.qbsense.app | tee result/running.txt || echo "not running" | tee result/running.txt
+          # The app presses its own buttons (QBSense/Look.swift, only in test builds) while pictures are taken.
+          look() { # name, how many pictures, steps
+            xcrun simctl launch --terminate-running-process "$ID" com.qbsense.app -look "$3"
+            for n in $(seq -w 1 "$2"); do sleep 3; xcrun simctl io "$ID" screenshot "result/$1-$n.png"; done
+            cat "$(xcrun simctl get_app_container "$ID" com.qbsense.app data)/Documents/look.txt" | tee "result/$1.txt" || true
+            xcrun simctl spawn "$ID" launchctl list | grep com.qbsense.app | tee -a "result/$1.txt" || echo "not running" | tee -a "result/$1.txt"
+          }
+          TAP="window.tap=t=>{const b=[...document.querySelectorAll('button,a')].find(b=>b.offsetParent&&b.innerText.toLowerCase().includes(t));if(b)b.click();return (b?'pressed ':'NOT FOUND ')+t};window.bad=[];addEventListener('error',e=>bad.push(e.message));addEventListener('unhandledrejection',e=>bad.push(String(e.reason)));'ready'"
+          SAY="JSON.stringify({size:[innerWidth,innerHeight],phone:qbDevice.info,bad})"
+          look start 5 "$TAP;;document.getElementById('skip').click();;$SAY"
+          look drill 14 "$TAP;;tap('try a drill');;1;;1;;1;;1;;(()=>{const f=document.querySelector('#play iframe');return f?f.contentDocument.title+' / '+f.contentDocument.body.innerText.slice(0,200):'no drill'})();;$SAY"
+          look account 6 "$TAP;;tap('create account');;$SAY"
       - name: Save the result
         if: always()
         run: |

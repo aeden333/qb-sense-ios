@@ -16,6 +16,6 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     func sceneDidBecomeActive(_ scene: UIScene) {
-        web.appBecameActive()
+        web.tellPage("qbappactive")
     }
 }

@@ -13,12 +13,17 @@ targets:
   QBSense:
     type: application
     platform: iOS
-    sources: [QBSense]
+    sources:
+      - QBSense
+      - path: www # the app's own pages, made by tools/build_www.pl: copied into the app as a folder
+        type: folder
+        buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.qbsense.app
         TARGETED_DEVICE_FAMILY: "1" # iPhone only for now; iPads can still run it in iPhone size
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_ENTITLEMENTS: QBSense/QBSense.entitlements
     info:
       path: QBSense/Info.plist
       properties:
@@ -27,6 +32,9 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
         LSRequiresIPhoneOS: true
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, es, fr, de]
+        NSCameraUsageDescription: To take a photo of a playbook page, so the app can draw its plays.
         UILaunchScreen:
           UIColorName: Navy
         UISupportedInterfaceOrientations:

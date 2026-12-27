@@ -1,119 +1,156 @@
 import UIKit
 import WebKit
 
-/// Shows the QB Sense pages. The website notices the app by the name "QBSenseApp" (app-mode.js there) and then
-/// leaves out what does not belong in the app. This side does what a page cannot: opens the checkout and other
-/// sites in Safari, taps the hand on throws and hits, and shows a screen of its own without internet.
+/// The one screen of the app. It shows the app's own pages (Pages.swift) over the whole screen, and turns the phone sideways for
+/// a drill. What the pages need from the iPhone goes through Bridge.swift.
 final class WebViewController: UIViewController {
-    private static let home = URL(string: "https://qbsense.com/index.html")!
-    private static let hosts: Set<String> = ["qbsense.com", "www.qbsense.com"]
     private static let navy = UIColor(red: 10 / 255, green: 22 / 255, blue: 40 / 255, alpha: 1)
+    private static let countryKey = "country"
 
     private var webView: WKWebView!
-    private let offline = OfflineView()
-    private var failedURL: URL?
+    private var bottom: NSLayoutConstraint!
+    private let pages = Pages()
+    private let bridge = Bridge()
+    private var sideways = false
 
     override var preferredStatusBarStyle: UIStatusBarStyle { .lightContent }
-    override var prefersHomeIndicatorAutoHidden: Bool { true }
+    override var prefersStatusBarHidden: Bool { sideways }
+    override var prefersHomeIndicatorAutoHidden: Bool { sideways }
+    override var preferredScreenEdgesDeferringSystemGestures: UIRectEdge { sideways ? .all : [] }
+    override var supportedInterfaceOrientations: UIInterfaceOrientationMask { sideways ? .landscape : .portrait }
 
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = Self.navy
+        bridge.screen = self
 
         let configuration = WKWebViewConfiguration()
-        configuration.applicationNameForUserAgent = "QBSenseApp/1.0"
         configuration.allowsInlineMediaPlayback = true
         configuration.mediaTypesRequiringUserActionForPlayback = []
-        configuration.userContentController.add(self, name: "qbHaptic")
+        configuration.setURLSchemeHandler(pages, forURLScheme: Pages.scheme)
+        configuration.userContentController.addScriptMessageHandler(bridge, contentWorld: .page, name: "qb")
 
         webView = WKWebView(frame: .zero, configuration: configuration)
         webView.navigationDelegate = self
         webView.uiDelegate = self
-        webView.allowsBackForwardNavigationGestures = true
         webView.isOpaque = false
         webView.backgroundColor = Self.navy
         webView.scrollView.backgroundColor = Self.navy
-        webView.scrollView.contentInsetAdjustmentBehavior = .never
+        webView.scrollView.contentInsetAdjustmentBehavior = .never // the pages keep clear of the camera themselves
+        webView.scrollView.bounces = false
+        webView.allowsLinkPreview = false
+        webView.translatesAutoresizingMaskIntoConstraints = false
+        view.addSubview(webView)
+        bottom = webView.bottomAnchor.constraint(equalTo: view.bottomAnchor)
+        NSLayoutConstraint.activate([
+            webView.topAnchor.constraint(equalTo: view.topAnchor), bottom,
+            webView.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+            webView.trailingAnchor.constraint(equalTo: view.trailingAnchor),
+        ])
+        NotificationCenter.default.addObserver(self, selector: #selector(keyboardMoved), name: UIResponder.keyboardWillChangeFrameNotification, object: nil)
 
-        offline.isHidden = true
-        offline.onRetry = { [weak self] in self?.retry() }
-
-        // Inside the safe area, so nothing sits under the clock, the camera or the home bar.
-        for part in [webView!, offline] {
-            part.translatesAutoresizingMaskIntoConstraints = false
-            view.addSubview(part)
-            NSLayoutConstraint.activate([
-                part.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
-                part.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor),
-                part.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor),
-                part.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor),
-            ])
+        bridge.store.onNews = { [weak self] in self?.tellPage("qbpurchase") }
+        bridge.store.listen()
+        openStart()
+        #if DEBUG
+        Look.start(webView)
+        #endif
+        Task { [weak self] in
+            let country = await Store.country()
+            guard let self, !country.isEmpty else { return }
+            UserDefaults.standard.set(country, forKey: Self.countryKey)
+            let letters = country.filter { $0.isLetter }
+            webView.evaluateJavaScript("window.qbDevice && (qbDevice.info.store = '\(letters)'); null", completionHandler: nil)
         }
-        webView.load(URLRequest(url: Self.home))
     }
 
-    /// The player came back, perhaps from paying in Safari: the page then looks for a new package (plan-gate.js).
-    func appBecameActive() {
+    /// Opens the first page, with everything the app remembers handed to it before it starts.
+    private func openStart() {
+        let saved = Memory.read()
+        if saved.isEmpty { Memory.writeSecret("") } // the keychain outlives a deleted app
+        let info: [String: Any] = [
+            "version": "\(Self.bundle("CFBundleShortVersionString")) (\(Self.bundle("CFBundleVersion")))",
+            "lang": String((Bundle.main.preferredLocalizations.first ?? "en").prefix(2)),
+            "store": UserDefaults.standard.string(forKey: Self.countryKey) ?? "",
+            "turns": true,
+        ]
+        let phone: [String: Any] = ["saved": saved, "secret": Memory.readSecret(), "info": info]
+        guard let data = try? JSONSerialization.data(withJSONObject: phone) else { return }
+        let scripts = webView.configuration.userContentController
+        scripts.removeAllUserScripts()
+        scripts.addUserScript(WKUserScript(source: "window.qbPhone = \(String(decoding: data, as: UTF8.self));", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        webView.load(URLRequest(url: Pages.start))
+    }
+
+    private static func bundle(_ key: String) -> String { Bundle.main.object(forInfoDictionaryKey: key) as? String ?? "" }
+
+    func tellPage(_ news: String) {
         guard isViewLoaded, webView != nil else { return }
-        webView.evaluateJavaScript("window.dispatchEvent(new Event('qbappactive'))", completionHandler: nil)
+        webView.evaluateJavaScript("window.dispatchEvent(new Event('\(news)')); null", completionHandler: nil)
     }
 
-    private func retry() {
-        offline.isHidden = true
-        webView.load(URLRequest(url: failedURL ?? webView.url ?? Self.home))
+    func turn(sideways way: Bool) {
+        guard way != sideways else { return }
+        sideways = way
+        setNeedsStatusBarAppearanceUpdate()
+        setNeedsUpdateOfHomeIndicatorAutoHidden()
+        setNeedsUpdateOfScreenEdgesDeferringSystemGestures()
+        setNeedsUpdateOfSupportedInterfaceOrientations()
+        // The phone is turned to the left. If iOS says no (another window is in front), it follows with the next turn of the phone.
+        view.window?.windowScene?.requestGeometryUpdate(.iOS(interfaceOrientations: way ? .landscapeRight : .portrait)) { _ in }
     }
 
-    private func staysInApp(_ url: URL) -> Bool {
-        if url.scheme == "about" || url.scheme == "blob" { return true }
-        guard url.scheme == "https", let host = url.host, Self.hosts.contains(host) else { return false }
-        if url.path == "/parents.html" { return false } // for the parent's own phone and payment
-        return !(url.query ?? "").contains("set-password") // needs Google sign-in, which only works in Safari
+    /// The pages end above the keyboard, so the field that is typed in stays in sight.
+    @objc private func keyboardMoved(_ news: Notification) {
+        guard let end = news.userInfo?[UIResponder.keyboardFrameEndUserInfoKey] as? CGRect else { return }
+        let covered = max(0, view.bounds.maxY - view.convert(end, from: nil).minY)
+        bottom.constant = end.isEmpty ? 0 : -covered
+        let time = news.userInfo?[UIResponder.keyboardAnimationDurationUserInfoKey] as? Double ?? 0.25
+        UIView.animate(withDuration: time) { self.view.layoutIfNeeded() }
+        webView.scrollView.setContentOffset(.zero, animated: false)
     }
 
-    private func openOutside(_ url: URL) {
-        guard let scheme = url.scheme, ["https", "http", "mailto"].contains(scheme) else { return }
+    func openOutside(_ url: URL) {
+        guard ["https", "mailto"].contains(url.scheme ?? "") else { return }
         UIApplication.shared.open(url)
     }
 
-    private func showOffline(for error: Error) {
-        let problem = error as NSError
-        // Not failures: a page replaced by the next one, and an address handed to Safari.
-        if problem.domain == NSURLErrorDomain && problem.code == NSURLErrorCancelled { return }
-        if problem.domain == "WebKitErrorDomain" && problem.code == 102 { return }
-        failedURL = problem.userInfo[NSURLErrorFailingURLErrorKey] as? URL
-        offline.isHidden = false
+    /// The iPhone's share menu. Answers whether something was sent.
+    func share(_ what: [String: Any]) async -> Bool {
+        var things: [Any] = []
+        if let text = what["text"] as? String, !text.isEmpty { things.append(text) }
+        if let link = what["url"] as? String, let url = URL(string: link) { things.append(url) }
+        if let code = what["image"] as? String, let data = Data(base64Encoded: code), let image = UIImage(data: data) { things.append(image) }
+        guard !things.isEmpty, presentedViewController == nil else { return false }
+        return await withCheckedContinuation { (done: CheckedContinuation<Bool, Never>) in
+            let menu = UIActivityViewController(activityItems: things, applicationActivities: nil)
+            var waiting = true // iOS may call this again, for example after a message that was not sent; only the first call counts
+            menu.completionWithItemsHandler = { _, sent, _, _ in
+                guard waiting else { return }
+                waiting = false
+                done.resume(returning: sent)
+            }
+            menu.popoverPresentationController?.sourceView = view // on an iPad the menu hangs on something
+            menu.popoverPresentationController?.sourceRect = CGRect(x: view.bounds.midX, y: view.bounds.midY, width: 1, height: 1)
+            present(menu, animated: true)
+        }
     }
 }
 
-// MARK: - Which pages open where
+// MARK: - Only the app's own pages are shown
 
 extension WebViewController: WKNavigationDelegate {
     func webView(_ webView: WKWebView, decidePolicyFor navigationAction: WKNavigationAction) async -> WKNavigationActionPolicy {
         guard let url = navigationAction.request.url else { return .cancel }
-        if let frame = navigationAction.targetFrame, !frame.isMainFrame { return .allow } // a view inside a page
-        if !staysInApp(url) {
-            openOutside(url)
-            return .cancel
-        }
-        if navigationAction.targetFrame == nil { // a link that asks for a new window
-            webView.load(navigationAction.request)
-            return .cancel
-        }
-        return .allow
-    }
-
-    func webView(_ webView: WKWebView, didCommit navigation: WKNavigation!) {
-        failedURL = nil
-        offline.isHidden = true
-    }
-
-    func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
-        showOffline(for: error)
+        if url.scheme == Pages.scheme || url.scheme == "about" || url.scheme == "blob" { return .allow }
+        if navigationAction.navigationType == .linkActivated { openOutside(url) }
+        return .cancel
     }
 
     /// iOS closed the page to free memory: open it again instead of leaving an empty screen.
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
-        webView.reload()
+        turn(sideways: false)
+        openStart()
     }
 }
 
@@ -147,21 +184,6 @@ extension WebViewController: WKUIDelegate {
             box.addAction(UIAlertAction(title: "Cancel", style: .cancel) { _ in done.resume(returning: nil) })
             box.addAction(UIAlertAction(title: "OK", style: .default) { [weak box] _ in done.resume(returning: box?.textFields?.first?.text) })
             present(box, animated: true)
-        }
-    }
-}
-
-// MARK: - A tap on the hand for throws, catches and hits (navigator.vibrate in app-mode.js)
-
-extension WebViewController: WKScriptMessageHandler {
-    func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
-        guard message.name == "qbHaptic", Self.hosts.contains(message.frameInfo.securityOrigin.host),
-              let pattern = message.body as? [Double], let longest = pattern.max() else { return }
-        if pattern.count > 1 { // an interception
-            UINotificationFeedbackGenerator().notificationOccurred(.error)
-        } else {
-            let style: UIImpactFeedbackGenerator.FeedbackStyle = longest >= 50 ? .heavy : longest >= 30 ? .medium : .light
-            UIImpactFeedbackGenerator(style: style).impactOccurred()
         }
     }
 }
