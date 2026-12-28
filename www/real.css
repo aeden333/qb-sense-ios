@@ -18,3 +18,5 @@
 #pricing .price-card .btn:disabled{opacity:.6}
 #pricing .ck-fine .link{margin-right:10px;padding:6px 0}
 #home .plan .step .go:empty{display:none}
+/* One line on every iPhone: its own condensed letters are wider than the design's */
+#ui h1{font-size:min(34px,calc(var(--w)*.084))}

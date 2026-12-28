@@ -44,9 +44,10 @@ jobs:
           }
           TAP="window.tap=t=>{const b=[...document.querySelectorAll('button,a')].find(b=>b.offsetParent&&b.innerText.toLowerCase().includes(t));if(b)b.click();return (b?'pressed ':'NOT FOUND ')+t};window.bad=[];addEventListener('error',e=>bad.push(e.message));addEventListener('unhandledrejection',e=>bad.push(String(e.reason)));'ready'"
           SAY="JSON.stringify({size:[innerWidth,innerHeight],phone:qbDevice.info,bad})"
-          look start 5 "$TAP;;document.getElementById('skip').click();;$SAY"
-          look drill 14 "$TAP;;tap('try a drill');;1;;1;;1;;1;;(()=>{const f=document.querySelector('#play iframe');return f?f.contentDocument.title+' / '+f.contentDocument.body.innerText.slice(0,200):'no drill'})();;$SAY"
-          look account 6 "$TAP;;tap('create account');;$SAY"
+          IN="window.inside=t=>{const f=document.querySelector('#play iframe'),b=f&&[...f.contentDocument.querySelectorAll('button')].find(b=>b.getClientRects().length&&b.innerText.trim().toLowerCase().startsWith(t));if(b)b.click();return (b?'pressed ':'NOT FOUND ')+t};'ready'"
+          look start 3 "1;;1;;1;;1;;$TAP;;$SAY" # the first start of a new simulator is slow
+          look drill 8 "$TAP;;$IN;;tap('try a drill');;1;;1;;inside('got it');;1;;1;;1;;inside('snap');;1;;$SAY"
+          look account 3 "$TAP;;tap('create account');;$SAY"
       - name: Save the result
         if: always()
         run: |
