@@ -38,6 +38,16 @@ document.addEventListener('DOMContentLoaded', function () {
   option.textContent = '3D quarterback view (Varsity)';
   if (view.value === '3d') { view.value = '2d'; view.dispatchEvent(new Event('change', { bubbles: true })); }
 });
+// Without a package a drill opens in the 3D view, as on the site (plan-gate.js, start3dView). 2D stays in the menu, and
+// a player who picked it there keeps it while the app is open.
+document.addEventListener('DOMContentLoaded', function () {
+  var view = document.getElementById('view3d');
+  if (!view || !qbTop || qbGuest || (window.qbAccount.plan || 'none') !== 'none') return;
+  view.addEventListener('change', function (event) { if (event.isTrusted) sessionStorage.setItem('qbsense_own_view', view.value); });
+  if (view.value === '3d' || sessionStorage.getItem('qbsense_own_view') === '2d' || /[?&]mine=/.test(qbSearch)) return;
+  view.value = '3d';
+  view.dispatchEvent(new Event('change', { bubbles: true }));
+});
 // A link to another drill opens it; any other page of the site is a screen of the app.
 function qbGo(address) {
   var url = String(address).replace(/^\/+/, ''), hash = url.split('#')[1] || '', drill = /^([a-z0-9-]+)\.html(?:\?([^#]*))?/.exec(url);
