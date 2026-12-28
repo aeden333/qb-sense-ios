@@ -1,0 +1,4 @@
+1: ready 
+2: pressed create account 
+3: {"size":[402,874],"phone":{"turns":true,"version":"1.0 (1)","store":"USA","lang":"en"},"bad":[]} 
+12504	0	UIKitApplication:com.qbsense.app[5bb6][rb-legacy]

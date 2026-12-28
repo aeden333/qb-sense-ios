@@ -1,0 +1,730 @@
+Xcode 26.6
+Build version 17F113
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project QBSense.xcodeproj -scheme QBSense -configuration Debug -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator26.5
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'QBSense' in project 'QBSense' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 53b3480a8dcdd40f7c2382ce53500c06
+Build description path: /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/XCBuildData/53b3480a8dcdd40f7c2382ce53500c06.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/qb-sense-ios/qb-sense-ios/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/qb-sense-ios/qb-sense-ios/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense-509949bfa207f7d5569ea0172ef815ab-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense.xcodeproj
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense-509949bfa207f7d5569ea0172ef815ab-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense.hmap (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense.DependencyStaticMetadataFileList (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense.DependencyMetadataFileList (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-project-headers.hmap (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-own-target-headers.hmap (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-generated-files.hmap (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-target-headers.hmap (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-non-framework-target-headers.hmap (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibPath-normal-x86_64.txt (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibPath-normal-arm64.txt (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibInstallName-normal-x86_64.txt (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibInstallName-normal-arm64.txt (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense_const_extract_protocols.json (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.SwiftFileList (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.SwiftConstValuesFileList (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.LinkFileList (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-OutputFileMap.json (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense_const_extract_protocols.json (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.SwiftFileList (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.SwiftConstValuesFileList (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.LinkFileList (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-OutputFileMap.json (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    write-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-OutputFileMap.json
+
+MkDir /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /bin/mkdir -p /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app
+
+Ld /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -install_name @rpath/QBSense.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense_dependency_info.dat -o /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+Ld /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -install_name @rpath/QBSense.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense_dependency_info.dat -o /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/__preview.dylib
+
+MkDir /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/unthinned (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /bin/mkdir -p /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/thinned (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /bin/mkdir -p /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Assets.xcassets (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Assets.xcassets --compile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator --bundle-identifier com.qbsense.app --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CreateUniversalBinary /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/__preview.dylib normal arm64\ x86_64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/__preview.dylib /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/__preview.dylib -output /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/__preview.dylib
+
+CpResource /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/www /Users/runner/work/qb-sense-ios/qb-sense-ios/www (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/qb-sense-ios/qb-sense-ios/www /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app
+
+CpResource /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/PrivacyInfo.xcprivacy /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/PrivacyInfo.xcprivacy (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/PrivacyInfo.xcprivacy /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Assets.xcassets (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Assets.xcassets --compile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver QBSense normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QBSense -Onone @/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-generated-files.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-own-target-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-project-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-Swift.h -working-directory /Users/runner/work/qb-sense-ios/qb-sense-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver QBSense normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QBSense -Onone @/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-generated-files.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-own-target-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-project-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-Swift.h -working-directory /Users/runner/work/qb-sense-ios/qb-sense-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_SwiftConcurrencyShims-2RCQZEJ65PVKOVH4C2L8EPMD1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_AvailabilityInternal-8FPTVE33QHH29JREAULFE3K8I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stdarg-1RYP60Q4GGWO0XA41Y1GLMZ2O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_SwiftConcurrencyShims-DG86LIQO3JYWFWKL6AZZGHALB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/DeveloperToolsSupport-EH3YVGG4G8K5BMCZPVWZ6UOU2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stdbool-2PLCMIYKS49CUMW23ZDXITPAG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stdarg-4F0TD60502PVB2R31459PI3L1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/SwiftShims-P2JFTCZCK9G86BO0EW3ERZJ6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ptrauth-8W52BOEZWJGQEG6RV6R7CNX9Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stddef-CV87BRCURWRUXN1RSYCNFTID.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/DeveloperToolsSupport-23N0AD759LLGVG8MFDUO7CMH9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_float-6OER980TVZJWEW2UWQY1KUC7H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_float-7PNTGSXMJR5YF8XXCPNRVMIOL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ptrcheck-63FFV95E91IVONTE7CXC65HI0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/SwiftShims-DB3SRUIJD3RNQ31G4SYSOKI80.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stddef-EP0UL6PDZLGQCV5GY1CTK9L34.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ptrcheck-9TM5UJEW9SAT3KW9ZO20HNLBS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_DarwinFoundation1-DNI4J263C72OVMPCZ0CLAL0LR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ptrauth-1PGZKNXQSJDWFGVOQPSZX8UYN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stdbool-C4S33LAVPH4XO8BHSV5HKT9ZI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_AvailabilityInternal-2NPSXQQLHMXJPOQI3711MQ4H4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_DarwinFoundation2-2YTJDQNZ7UPB0XQFG3BIQO7QH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ExtensionFoundation-8UMJ0CKAV1MYEQED9WXHVX6L5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_DarwinFoundation1-FP6QFLC7R408RH1BWQZFW14O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_limits-8GGC73KCGIOOVL8DB3QZ0OY8Q.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/sys_types-2BLTBGZRJFRID0WD8OFGSLI5B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_tgmath-28WOD4PMN3XUKPULV4AJT7JXB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_limits-9FB58Z9IIVLJNHPXO9WC2EVR3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ExtensionFoundation-AJARWCAVFR871AIW1G6AHR8QM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_DarwinFoundation2-372283T2IFUK9F1MGOJXAO21L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stdint-ASEM0OFGRVRFDH4SWLU99DODO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stdatomic-9NLJ5V5S0ML86Z9NA4TNMRFU5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_DarwinFoundation3-7YMOU4OHTATO08APUANM2OUT4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_tgmath-DOBZZTS74FHIDXEN78JNBKYIP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/sys_types-DDC14PDNS69R0A422XFXYJKCX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stdint-9194B7V8OUMG02VZ5FB24VZPN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_inttypes-A5D97ZZAZK97UHDAFXD63Y7GI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_intrinsics-D1LIPUC65CZYMFM9SJTG78J5P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_stdatomic-E7FCK8H9X1QISMHN46RP7ZV1N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_DarwinFoundation3-CRXDRYEOO18BBO76EHH70OAB7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_intrinsics-ABQU4YR8PKE8JZ0WRZK8GA6OJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/_Builtin_inttypes-BSDQBZ91I2C7MA5AQMMLVHGYP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/simd-BTTIPV1B91QTGGPU1JHVN6PLX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Darwin-AZ0I4C7ZLGAEYV6DWU493D60A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/simd-92V17OMSHGYSXBF5BPX7HGCE0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ObjectiveC-AS4XJKAAWHUEDG7LTXO6IFQSX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Spatial-CLTHDYHLHCJ6LATXPIXC66QE2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/MachO-6FIN7LKZVQBS9PVIVD0Y6BGNE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Spatial-LFBWXSLGEZ05R16D7C25ZE6A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Darwin-EQQD61O2GUMRA3OCUYT3IGUUU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/os_object-DRQ2H9LW1XM3P0X5LWO4VAY0T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/os_workgroup-9HKL1PVN0E3ZO1L7HE2B9H3S1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Dispatch-EE2GQ1IR1QZ9FPX4RE51Z7INF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/MachO-CCDYVCN4UDSV8W45ZE90Y393H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ObjectiveC-BRPBV5UJ40N6FVK7Q4U6PO38R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreFoundation-C8LQ4SERH46IQEN7IHSTUZO7F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/XPC-C14PHP6351SI3BOAO63LP48HR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/dnssd-4MUS4C9EOOGEDANM3W2MTHI55.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/os_object-C4KXR00YKI6I8ZYUKQILFOUDM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/os-49DAX1S1WMPKA7Z1HVLLEIRO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/os_workgroup-CC9CYG71PUUO21K4KW9M52CKR.pcm
+
+LinkAssetCatalog /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Assets.xcassets (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-linkAssetCatalog --thinned /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app --plist-output /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/AppIcon60x60@2x.png (in target 'QBSense' from project 'QBSense')
+note: Emplaced /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/Assets.car (in target 'QBSense' from project 'QBSense')
+note: Emplaced /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/AppIcon76x76@2x~ipad.png (in target 'QBSense' from project 'QBSense')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Dispatch-84YQUXFDHH37VWLV8KQY151FO.pcm
+
+ProcessInfoPlistFile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/Info.plist /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Info.plist (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-infoPlistUtility /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/assetcatalog_generated_info.plist -o /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Security-BG68SSZS7HWM007343A9USWGI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreGraphics-CR701GMCEQF3Y1TURFPT2RR3X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CFNetwork-DF1NT4IYHY5Q1VL5E0C82EOFH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreFoundation-EQ9M23MNGXLOZOM3R4GCLFP24.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/XPC-2CS21Y5P33POALOHQ0PX9FWA1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Foundation-28KIMYOSW53JVX8NZXOVBYZBL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreText-DARLX6N51XVCUW278ZDIRH61J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ImageIO-4AXE0422YNJE6PEYOBNYCT1TA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CFNetwork-3X50UABHF7QK8EZPMJTI9MH9R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreGraphics-EWKQV38JXGCOOMZRQHIC6ZEV9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Security-7FVHJ83F26LQXF152LXBXU6KS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/os-F5BMKH352A62JFHXQTG823XVR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreText-43LO0578627ISH4NDYTHKTC43.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Foundation-BYYU0WBX1RN6USGBWJSF5WOHI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/UIUtilities-305VE7Y525N59FXPEP2Z1ZR7X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreTransferable-B2D57HLEVYT4M5WEWI4DEFRJN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/FileProvider-9S4GDTA10KW0XJAM4UM4JBFSQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Symbols-COSNDKPKLWRR94RPBZ3ES43PF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/ImageIO-D68QWE9159I2YOO8YQZFFVN6G.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/IOSurface-6BIF25NWTQ33A2ECMLI12TBTI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Accessibility-E0ILIDJB7N9D0ZCPNZ8LZNF2B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/OpenGLES-ARVV1F16TBAIQAPZ7SSFZVY2W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/UniformTypeIdentifiers-7FTEVDNXNM8LHIR212NCX0NP8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/DataDetection-4HXGR4WS0BQV60XUECQ1EJ789.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Network-5A9ZF8SI5FB56BIECGUFLAK85.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Metal-A99JZCCMJDL5AX0WGO50K8RSS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/FileProvider-M9BYBHB7S7J93QLEHAQQYMLO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/UniformTypeIdentifiers-E9AY341XDZESXAMZ50C6NGBVN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Symbols-DN2VAQRBJW8FSPIKCROIUUBI4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/BackgroundAssets-19Z85S6MF2ISYG78WEZS1ED6H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/OpenGLES-2UFLO43XBEDGMF2IBLSTP074T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/LocalAuthentication-47Y7ZYB0UWC71IPUWMCSA2CNF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/DataDetection-EIXM4K4W4JF4OSE9RP858H0LG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreData-1KOUABH8L4ZUJUAYCA81KELDU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/IOSurface-85SA7H051GEJPQ91VUXP2E05G.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreVideo-8BBOVCYGL3833RLWXH8NPEMOO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Accessibility-3SPVEJQ0MTHCT1ZHRFTO13J1E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Metal-14CGRYOIMY3RBJD2NKYCHE1Q3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreImage-4GTFCRPPSQ2MRAGX5Q04LUIJS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/UIUtilities-EJVWRD6WQJHB5UZOIUA62S3TV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/QuartzCore-ATHTWPPM3YZHN3PY82K2LSH0M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/UserNotifications-DGPI4S9CGV3E653N1EBNEAB8Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/LocalAuthentication-F0JA2KXRILRCGXNFZ6VBRXA4I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreVideo-7PEX7J3VCBVR8L57FKNDYX609.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/BackgroundAssets-15KO19MCT8CFLTP8RZDBAZUNT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/OSLog-AH73CZ5AHISX10YITF1QQSB22.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreImage-5EM70WN5OW5GRFMX9VE7B7FCR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/QuartzCore-1TSMJNS5NU4FBO0A17YA26427.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/SwiftUICore-ABWB3XGI654TOVLR3N3NJ6JBN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/UIKit-9ANT8UFQXK0QSDBSKRSLYFJQ5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreTransferable-AWC04WASXOXZD8ILLJ55UVUC7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/SwiftUICore-6JHALKWTBEX4ZUMFQQWPO8WXZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/CoreData-77AYNK4J4WLJMPZKW4Z5OSKWW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/dnssd-DP50TXYW7NW6BN1TRMX8MNF1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/UserNotifications-5FDA0LLKCUSI74030SY24JSVO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Network-4J9Z64ORZVL5306644T6CKZUA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/OSLog-F3ITCXWM5IS5BINGFYPK5U7X2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/UIKit-4D20W322ABVESSTPQC8HLILXT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/StoreKit-A5DDGCKG8O8FMAHVE5MC44WFY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/PDFKit-3RH9ISAJBVA6PZT1NVZ8Z0P7Y.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/SwiftUI-7KK97FPOTAUPUMDSKWGYF9CPC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/WebKit-1AL3BRI0DO3ZT6OGUWY9F71KW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/SwiftUI-390W2LG13VMC7A7094VCTSXK6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/WebKit-48I8EQTSUXIRX71S49QJ7HDUL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/PDFKit-YTHQYR64ZEA7A2IDV959KW37.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ QBSense (in target 'QBSense' from project 'QBSense')
+EmitSwiftModule normal x86_64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/StoreKit-AN9M43BRHIUT3XB0C15BTKRJ2.pcm
+
+SwiftCompile normal x86_64 Compiling\ Memory.swift,\ Pages.swift,\ Reminders.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Memory.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Pages.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Reminders.swift (in target 'QBSense' from project 'QBSense')
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Memory.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Pages.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Reminders.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal x86_64 Compiling\ Age.swift,\ App.swift,\ Bridge.swift,\ Look.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Age.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/App.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Bridge.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Look.swift (in target 'QBSense' from project 'QBSense')
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Age.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/App.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Bridge.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Look.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ QBSense (in target 'QBSense' from project 'QBSense')
+
+EmitSwiftModule normal arm64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for QBSense (in target 'QBSense' from project 'QBSense')
+
+SwiftDriver\ Compilation\ Requirements QBSense normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QBSense -Onone @/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-generated-files.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-own-target-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-project-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-Swift.h -working-directory /Users/runner/work/qb-sense-ios/qb-sense-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for QBSense (in target 'QBSense' from project 'QBSense')
+
+SwiftDriver\ Compilation\ Requirements QBSense normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QBSense -Onone @/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-generated-files.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-own-target-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-project-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-Swift.h -working-directory /Users/runner/work/qb-sense-ios/qb-sense-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ Store.swift,\ WebViewController.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Store.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/WebViewController.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'QBSense' from project 'QBSense')
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Store.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/WebViewController.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+/Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/WebViewController.swift:63:21: warning: consider using asynchronous alternative function
+            webView.evaluateJavaScript("window.qbDevice && (qbDevice.info.store = '\(letters)'); null", completionHandler: nil)
+                    ^
+WebKit.WKWebView.evaluateJavaScript:2:11: note: 'evaluateJavaScript' declared here
+open func evaluateJavaScript(_ javaScriptString: String) async throws -> Any?}
+          ^
+
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/QBSense-Swift.h /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-Swift.h /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-Swift.h (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-Swift.h -arch x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-Swift.h -o /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/QBSense-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Memory.swift, Pages.swift, Reminders.swift (in target 'QBSense' from project 'QBSense')
+
+Copy /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftmodule (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftmodule /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftdoc (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftdoc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.abi.json (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.abi.json /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftmodule (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftmodule /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftdoc (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftdoc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.abi.json (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.abi.json /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftsourceinfo (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftsourceinfo /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+Copy /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftsourceinfo (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftsourceinfo /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ Memory.swift,\ Pages.swift,\ Reminders.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Memory.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Pages.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Reminders.swift (in target 'QBSense' from project 'QBSense')
+
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Memory.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Pages.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Reminders.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal x86_64 Compiling\ Store.swift,\ WebViewController.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Store.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/WebViewController.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'QBSense' from project 'QBSense')
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Store.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/WebViewController.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+/Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/WebViewController.swift:63:21: warning: consider using asynchronous alternative function
+            webView.evaluateJavaScript("window.qbDevice && (qbDevice.info.store = '\(letters)'); null", completionHandler: nil)
+                    ^
+WebKit.WKWebView.evaluateJavaScript:2:11: note: 'evaluateJavaScript' declared here
+open func evaluateJavaScript(_ javaScriptString: String) async throws -> Any?}
+          ^
+
+SwiftCompile normal x86_64 /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Age.swift, App.swift, Bridge.swift, Look.swift (in target 'QBSense' from project 'QBSense')
+
+SwiftCompile normal arm64 Compiling\ Age.swift,\ App.swift,\ Bridge.swift,\ Look.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Age.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/App.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Bridge.swift /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Look.swift (in target 'QBSense' from project 'QBSense')
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Age.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/App.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Bridge.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/Look.swift (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling Memory.swift, Pages.swift, Reminders.swift (in target 'QBSense' from project 'QBSense')
+
+SwiftDriverJobDiscovery normal arm64 Compiling Store.swift, WebViewController.swift, GeneratedAssetSymbols.swift (in target 'QBSense' from project 'QBSense')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Store.swift, WebViewController.swift, GeneratedAssetSymbols.swift (in target 'QBSense' from project 'QBSense')
+
+SwiftDriver\ Compilation QBSense normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QBSense -Onone @/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-generated-files.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-own-target-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-project-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-Swift.h -working-directory /Users/runner/work/qb-sense-ios/qb-sense-ios -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/QBSense.debug.dylib normal x86_64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.LinkFileList -install_name @rpath/QBSense.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.swiftmodule @/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/QBSense.debug.dylib
+
+SwiftDriverJobDiscovery normal arm64 Compiling Age.swift, App.swift, Bridge.swift, Look.swift (in target 'QBSense' from project 'QBSense')
+
+SwiftDriver\ Compilation QBSense normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QBSense -Onone @/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-generated-files.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-own-target-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-project-headers.hmap -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-Swift.h -working-directory /Users/runner/work/qb-sense-ios/qb-sense-ios -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/QBSense.debug.dylib normal arm64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.LinkFileList -install_name @rpath/QBSense.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.swiftmodule @/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/QBSense.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-ExecutorLinkFileList-normal-x86_64.txt (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    construct-stub-executor-link-file-list /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/QBSense.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'QBSense' from project 'QBSense')
+
+Ld /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/QBSense normal x86_64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-ExecutorLinkFileList-normal-x86_64.txt /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/QBSense.debug.dylib -o /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/QBSense
+
+CreateUniversalBinary /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/QBSense.debug.dylib normal arm64\ x86_64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/QBSense.debug.dylib /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/QBSense.debug.dylib -output /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/QBSense.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-ExecutorLinkFileList-normal-arm64.txt (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    construct-stub-executor-link-file-list /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/QBSense.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'QBSense' from project 'QBSense')
+
+Ld /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/QBSense normal arm64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/QBSense.debug.dylib -o /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/QBSense
+
+CreateUniversalBinary /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/QBSense normal arm64\ x86_64 (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/Binary/QBSense /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/Binary/QBSense -output /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/QBSense
+
+ExtractAppIntentsMetadata (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.i7LAUY/Metal.xctoolchain --module-name QBSense --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.qbsense.app --output /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app --target-triple arm64-apple-ios16.0-simulator --target-triple x86_64-apple-ios16.0-simulator --binary-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/QBSense --dependency-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense_dependency_info.dat --dependency-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense_dependency_info.dat --stringsdata-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.SwiftFileList --source-file-list /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.SwiftFileList --metadata-file-list /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/arm64/QBSense.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/Objects-normal/x86_64/QBSense.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-27 23:59:15.910 appintentsmetadataprocessor[2418:10505] Starting appintentsmetadataprocessor export
+2026-12-27 23:59:15.920 appintentsmetadataprocessor[2418:10505] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/QBSense.debug.dylib --scan-folder /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/Frameworks --scan-folder /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/PlugIns --scan-folder /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/SystemExtensions --scan-folder /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.i7LAUY/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/Info.plist --temp-dir-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/ssu --bundle-id com.qbsense.app --product-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app --extracted-metadata-path /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/Metadata.appintents --metadata-file-list /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Intermediates.noindex/QBSense.build/Debug-iphonesimulator/QBSense.build/QBSense.DependencyMetadataFileList --source-file /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app/Info.plist --archive-ssu-assets
+2026-12-27 23:59:15.972 appintentsnltrainingprocessor[2423:10514] Parsing options for appintentsnltrainingprocessor
+2026-12-27 23:59:15.973 appintentsnltrainingprocessor[2423:10514] Starting AppIntents SSU YAML Generation
+2026-12-27 23:59:15.993 appintentsnltrainingprocessor[2423:10514] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app
+
+Validate /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    builtin-validationUtility /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app (in target 'QBSense' from project 'QBSense')
+    cd /Users/runner/work/qb-sense-ios/qb-sense-ios
+    /usr/bin/touch -c /Users/runner/work/qb-sense-ios/qb-sense-ios/build/Build/Products/Debug-iphonesimulator/QBSense.app
+
+** BUILD SUCCEEDED **
+

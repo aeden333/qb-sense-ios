@@ -1,0 +1,19 @@
+1: ready 
+2: pressed try a drill 
+3: 1 
+4: 1 
+5: 1 
+6: 1 
+7: Read & Throw | QB Sense VR / ← Drills
+Snap
+More ⋯
+Mesh (Trips): your play
+corner
+drag
+sit
+shallow
+swing
+How it works
+Drag to look around. After the snap, hold Bullet, Touch or Lob to set the power, then let go to throw: the ring  
+8: {"size":[874,402],"phone":{"version":"1.0 (1)","store":"USA","lang":"en","turns":true},"bad":[]} 
+6804	0	UIKitApplication:com.qbsense.app[af15][rb-legacy]

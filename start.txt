@@ -1,0 +1,4 @@
+1: ready 
+2: ok PROBLEM Error Domain=WKErrorDomain Code=4 "A JavaScript exception occurred" UserInfo={WKJavaScriptExceptionLineNumber=1, WKJavaScriptExceptionMessage=TypeError: null is not an object (evaluating 'document.getElementById('skip').click'), WKJavaScriptExceptionColumnNumber=32, NSLocalizedDescription=A JavaScript exception occurred}
+3: ok PROBLEM Error Domain=WKErrorDomain Code=4 "A JavaScript exception occurred" UserInfo={WKJavaScriptExceptionLineNumber=1, WKJavaScriptExceptionMessage=ReferenceError: Can't find variable: qbDevice, WKJavaScriptExceptionColumnNumber=61, NSLocalizedDescription=A JavaScript exception occurred}
+4002	0	UIKitApplication:com.qbsense.app[cf31][rb-legacy]

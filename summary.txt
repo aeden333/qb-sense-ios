@@ -1,0 +1,3 @@
+** BUILD SUCCEEDED **
+/Users/runner/work/qb-sense-ios/qb-sense-ios/QBSense/WebViewController.swift:63:21: warning: consider using asynchronous alternative function
+2026-12-27 23:59:15.920 appintentsmetadataprocessor[2418:10505] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
