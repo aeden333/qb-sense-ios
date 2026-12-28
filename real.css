@@ -1,0 +1,22 @@
+/* The app's own additions to the design. */
+.link{display:inline;padding:0;color:var(--route);text-decoration:underline;text-underline-offset:3px}
+#sheet .fine a{color:var(--route)}#sheet .fine{margin-top:14px}
+#sheet .err{color:var(--red);font-weight:600;margin-top:12px}#sheet .err:empty{display:none}
+#sheet .note{margin:12px 0;padding:12px 14px;border-radius:12px;background:#3A2A12;border:1px solid var(--ball)}
+#sheet select,#sheet input[type=number],#sheet input[type=file]{width:100%;height:50px;border-radius:10px;border:1px solid #4A5D82;background:var(--night);padding:0 14px;font-size:16px}
+#sheet input[type=file]{padding:11px 14px}
+#sheet label[hidden]{display:none}#sheet .agree>span{display:block;font-weight:400;margin:0}
+#sheet .go:disabled{opacity:.5}
+.paper.one{padding:0;overflow:hidden}.paper.one img{display:block;width:100%;max-height:46vh;object-fit:contain;background:#fff}
+.set .val{overflow:hidden;text-overflow:ellipsis}
+/* Terms and Privacy */
+.legal{padding-top:34px}.legal h1{font-size:34px;margin:0 0 8px}.legal h2{font-size:24px!important;margin:24px 0 6px!important}.legal p,.legal li{margin:0 0 10px;color:#D5DEEA}.legal ul{padding-left:20px}.legal a{color:var(--route)}.legal b,.legal strong{color:var(--chalk)}
+/* Buying */
+#pricing #checkoutCard .link{color:#7FE3F7}#pricing #checkoutCard{margin-top:16px;margin-bottom:16px}
+#pricing #site{display:block;width:100%;margin-top:10px;padding:12px 16px;border:1px solid #4A5F88;border-radius:10px;background:transparent;color:#fff}
+#pricing #site small{display:block;margin-top:3px;font:500 13px/1.35 Barlow,-apple-system,Arial,sans-serif;letter-spacing:0;text-transform:none;color:#B9C6D9}
+#pricing .price-card .btn:disabled{opacity:.6}
+#pricing .ck-fine .link{margin-right:10px;padding:6px 0}
+#home .plan .step .go:empty{display:none}
+/* One line on every iPhone: its own condensed letters are wider than the design's */
+#ui h1{font-size:min(34px,calc(var(--w)*.084))}
